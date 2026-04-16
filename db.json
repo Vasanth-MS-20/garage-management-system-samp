@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Admin User",
+      "username": "admin",
+      "clerkUserId": "",
+      "email": "admin@garage.com",
+      "password": "1234",
+      "role": "ADMIN",
+      "permissions": [
+        "CUSTOMER:CREATE",
+        "CUSTOMER:READ",
+        "CUSTOMER:UPDATE",
+        "CUSTOMER:DELETE",
+        "VEHICLE:CREATE",
+        "VEHICLE:READ",
+        "SERVICE:CREATE",
+        "SERVICE:READ",
+        "SERVICE:UPDATE",
+        "SERVICE:DELETE"
+      ]
+    },
+    {
+      "id": 2,
+      "fullName": "Staff User",
+      "username": "staff",
+      "clerkUserId": "",
+      "email": "staff@garage.com",
+      "password": "1234",
+      "role": "STAFF",
+      "permissions": [
+        "CUSTOMER:READ",
+        "CUSTOMER:CREATE",
+        "VEHICLE:READ",
+        "SERVICE:READ",
+        "SERVICE:UPDATE"
+      ]
+    },
+    {
+      "id": 3,
+      "fullName": "Mechanic User",
+      "username": "mechanic",
+      "clerkUserId": "",
+      "email": "mech@gmail.com",
+      "password": "1234",
+      "role": "MECHANIC",
+      "permissions": ["VEHICLE:READ", "SERVICE:READ", "SERVICE:UPDATE"]
+    }
+  ],
+
+  "customers": [
+    {
+      "id": 1,
+      "name": "Ravi",
+      "phone": "9876543210"
+    }
+  ],
+
+  "vehicles": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "model": "Honda",
+      "type": "Car",
+      "number": "TN01AB1234"
+    }
+  ],
+
+  "services": [
+    {
+      "id": 1,
+      "vehicleId": 1,
+      "description": "Oil Change",
+      "status": "pending",
+      "date": "2023-01-15"
+    },
+    {
+      "id": 2,
+      "vehicleId": 1,
+      "description": "Tire Rotation",
+      "status": "completed",
+      "date": "2023-02-20"
+    },
+    {
+      "id": 3,
+      "vehicleId": 1,
+      "description": "Brake Inspection",
+      "status": "pending",
+      "date": "2023-03-10"
+    }
+  ]
+}
